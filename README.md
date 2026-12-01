@@ -36,7 +36,7 @@ Additional features:
 * extra utilities (e.g. formatted printing to string).
 
 For a guided walkthrough of the filesystem, stream, iterator, and typed I/O
-layers, see [the programming guide](doc/programming_guide.md).
+layers, see [the programming guide](https://github.com/dejwk/roo_io/blob/main/doc/programming_guide.md).
 
 ## Host emulation
 
@@ -176,7 +176,7 @@ fragmented scopes, moves, nesting rejection, bus/GPIO/transfer failures, and cle
 
 ## Pico support and focused targets
 
-See [the staged Pico support design](doc/pico_support.md). `:core` provides
+See [the staged Pico support design](https://github.com/dejwk/roo_io/blob/main/doc/pico_support.md). `:core` provides
 portable memory/data/text I/O; `:filesystem` provides generic mount abstractions;
 `:posix_fs` supplies native descriptors; `:ringbuffer` is nonblocking storage;
 `:ringpipe` requires a threaded runtime. The existing `:roo_io` aggregate retains
